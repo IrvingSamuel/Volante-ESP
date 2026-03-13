@@ -1,0 +1,25 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Python visualizer
+visualizador/venv/
+visualizador/.venv/
+visualizador/__pycache__/
+visualizador/*.pyc
+
+# .NET visualizer
+visualizador-csharp/VolanteVisual/bin/
+visualizador-csharp/VolanteVisual/obj/
+
+# Logs and temp
+*.log
+*.tmp
+*.swp

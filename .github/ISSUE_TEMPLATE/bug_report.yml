@@ -1,0 +1,32 @@
+name: Bug report
+description: Reporte um problema para ajudar a melhorar o projeto
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o comportamento observado.
+      placeholder: Ao girar o volante, o eixo trava no centro...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Ligue o ESP32
+        2. Conecte via Bluetooth
+        3. Abra o jogo X
+        4. ...
+    validations:
+      required: true
+
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: SO, versao do PlatformIO, jogo, etc.
+      placeholder: Ubuntu 24.04, PlatformIO 6.x, Assetto Corsa
