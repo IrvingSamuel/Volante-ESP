@@ -187,3 +187,4 @@ Projeto open source - use e modifique como quiser! 🎉
 
 Sugestões e melhorias são bem-vindas!
 
+
